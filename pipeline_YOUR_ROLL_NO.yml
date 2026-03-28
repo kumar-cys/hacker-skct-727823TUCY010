@@ -1,0 +1,6 @@
+project_name: SKCT_727823TUCY010_DirectoryBruteforcer
+roll_number: 727823TUCY010
+stages:
+  - setup_lab
+  - run_tool
+  - analyze_results
